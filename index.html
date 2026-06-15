@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Tigresss Birthday World</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<audio id="introMusic" loop preload="auto">
+    <source src="music/rajini_intro.mp3" type="audio/mpeg">
+</audio>
+<audio id="chapter1Music" loop preload="auto">
+    <source src="music/Oh Oh Oh My Friend.mp3" type="audio/mpeg">
+</audio>
+<button id="musicToggle">
+🔊 MUSIC ON
+</button>
+<div id="loader">
+    <div class="loader-content">
+        <h1 class="main-title">The Tigresss Birthday World</h1>
+        <p class="sub-title">You Are Invited</p>
+        <button id="enterBtn">Enter</button>
+    </div>
+</div>
+
+<div id="mainContent" style="display:none;">
+
+
+<section class="hero">
+
+    <div id="titleReveal">
+        <h2 id="ravalikaText">R</h2>
+        <h3 id="tigressText">THE TIGRESSS</h3>
+    </div>
+
+    <div id="welcomeSection">
+
+        <h1 class="welcomeLine">Welcome To</h1>
+
+        <h2 class="worldWord" id="word1">
+            Ravalika's
+        </h2>
+
+        <h2 class="worldWord" id="word2">
+            Birthday
+        </h2>
+
+        <h2 class="worldWord" id="word3">
+            World
+        </h2>
+
+        <div id="inviteCard">
+
+            <p>You Are Invited</p>
+
+            <button id="continueBtn">
+                Enter The World
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="cuteUniverse">
+
+    <h2 class="sectionTitle">
+        The Many Faces of Tigresss
+    </h2>
+
+    <div id="scratchSection">
+
+        <div class="progressText">
+            Face <span id="currentFace">1</span> of 25
+        </div>
+
+        <div class="scratchCard">
+
+            <img
+                id="faceImage"
+                src="photos/cute/Cute 1.png"
+                alt="Face"
+            >
+
+            <canvas id="scratchCanvas"></canvas>
+
+        </div>
+
+        <div class="navBtns">
+
+<button id="prevFaceBtn">
+← Previous
+</button>
+
+<button id="nextFaceBtn">
+Next Face →
+</button>
+
+</div>
+
+    </div>
+
+</section>
+
+<section id="memoriesIntro" style="display:none;">
+
+<h1 class="chapterNumber">
+CHAPTER II
+</h1>
+
+<h1 class="cinematicStory">
+Our Friendship Begins
+</h1>
+<h2 class="cinematicDate">
+December 15, 2023
+</h2>
+
+<p class="chapterTagline">
+A Story Worth Remembering
+</p>
+
+<button id="enterMemoriesBtn">
+Enter Chapter II
+</button>
+
+</section>
+<section id="fruitGameSection" style="display:none;">
+
+<h2 class="gameTitle">
+Play The Game To Reveal Our First Memory
+</h2>
+
+<div class="scoreBoard">
+Score: <span id="score">0</span> / 100
+</div>
+
+<div id="fruitArea">
+
+<canvas id="gameCanvas"></canvas>
+
+</div>
+
+</section>
+<div id="memoryRevealPopup" style="display:none;">
+
+<h1 class="revealTitle">
+CONGRATULATIONS
+</h1>
+
+<p class="revealText">
+You Revealed The First Memory Of Us ❤️
+</p>
+
+<button id="revealMemoryBtn">
+Where It All Started
+</button>
+
+</div>
+<section id="memoriesSection" style="display:none;">
+    
+
+<div class="memoryIntroCard" style="display:none;">
+
+<h1 class="whereStarted">
+WHERE IT ALL STARTED
+</h1>
+
+<p class="memoryDate">
+December 15, 2023
+</p>
+
+</div>
+
+<div class="memoryCard" style="display:none;">
+
+<img
+id="firstMemory"
+src="photos/memories/memories 1.jpg"
+>
+
+</div>
+<button id="showMoreMemoriesBtn" style="display:none;">
+Click Here To See More
+</button>
+
+<h2 class="sectionTitle" id="memoryLaneTitle" style="display:none;">
+The Tigresss Lane
+</h2>
+
+<div class="memoryGallery" id="memoryGallery" style="display:none;">
+
+
+<img class="memoryPhoto" src="photos/memories/memories 2.jpg">
+
+<img class="memoryPhoto" src="photos/memories/memories 3.png">
+<img class="memoryPhoto" src="photos/memories/memories 4.png">
+<img class="memoryPhoto" src="photos/memories/memories 5.png">
+<img class="memoryPhoto" src="photos/memories/memories 6.png">
+<img class="memoryPhoto" src="photos/memories/memories 7.png">
+<img class="memoryPhoto" src="photos/memories/memories 8.png">
+<button id="chapter3Btn">
+
+ENTER CHAPTER III
+
+</button>
+
+</div>
+</section>
+<section id="emotionalSection" style="display:none;">
+<h1 class="chapterNumber">
+CHAPTER III
+</h1>
+<img class="emotionalPhoto" src="photos/emotional/emotional 1.jpg">
+
+<img class="emotionalPhoto" src="photos/emotional/emotional 2.png">
+
+<img class="emotionalPhoto" src="photos/emotional/emotional 3.png">
+
+<img class="emotionalPhoto" src="photos/emotional/emotional 4.png">
+
+<img class="emotionalPhoto" src="photos/emotional/emotional 5.png">
+
+<img class="emotionalPhoto" src="photos/emotional/emotional 6.jpg">
+
+<img class="emotionalPhoto" src="photos/emotional/emotional 7.jpg">
+
+<img class="emotionalPhoto" src="photos/emotional/emotional 8.jpg">
+
+<img class="emotionalPhoto" src="photos/emotional/emotional 9.jpg">
+
+<img class="emotionalPhoto" src="photos/emotional/emotional 10.png">
+
+<img class="emotionalPhoto" src="photos/emotional/emotional 11.jpg">
+
+<img class="emotionalPhoto" src="photos/emotional/emotional 12.jpg">
+
+<img class="emotionalPhoto" src="photos/emotional/emotional 13.jpg">
+
+<img class="emotionalPhoto" src="photos/emotional/emotional 14.jpg">
+
+<img class="emotionalPhoto" src="photos/emotional/emotional 15.png">
+
+<button id="chapter4Btn">
+ENTER CHAPTER IV
+</button>
+</section>
+
+<section id="chapter3Intro" style="display:none;">
+
+<h1 class="chapterNumber">
+CHAPTER III
+</h1>
+
+<h1 class="cinematicStory">
+The Bond We Built
+</h1>
+
+<h2 class="cinematicDate">
+Some Friendships Become Family
+</h2>
+
+<p class="chapterTagline">
+A Friendship That Grew Stronger With Time
+</p>
+
+<button id="enterChapter3Btn">
+Enter Chapter III
+</button>
+
+</section>
+<section id="chapter4Intro" style="display:none;">
+
+<h1 class="chapterNumber">
+CHAPTER IV
+</h1>
+
+<h1 class="cinematicStory">
+THE RAVALIKA AURA
+</h1>
+
+<h2 class="cinematicDate">
+The Girl Who Became Best Friend Forever
+</h2>
+
+<p class="chapterTagline">
+Not Just A Friend.
+She Is My Best Friend.
+</p>
+
+<p class="chapterTagline">
+Every Group Has A Special Person.
+I Have Tigressssss.
+</p>
+
+<button id="enterChapter4Btn">
+Enter Chapter IV
+</button>
+
+</section>
+<section id="queenSection" style="display:none;">
+    <h1 class="cinematicStory">
+THE AURA OF RAVALIKA
+</h1>
+
+<img class="queenPhoto" src="photos/queen/queen 1.png">
+
+<img class="queenPhoto" src="photos/queen/queen 2.png">
+
+<img class="queenPhoto" src="photos/queen/queen 3.png">
+
+<img class="queenPhoto" src="photos/queen/queen 4.png">
+
+<img class="queenPhoto" src="photos/queen/queen 5.png">
+
+<img class="queenPhoto" src="photos/queen/queen 6.png">
+
+<img class="queenPhoto" src="photos/queen/queen 7.png">
+
+<img class="queenPhoto" src="photos/queen/queen 8.png">
+
+<img class="queenPhoto" src="photos/queen/queen 9.png">
+
+<button id="finalChapterBtn">
+ENTER FINAL CHAPTER
+</button>
+
+</section>
+<section id="finalChapterIntro" style="display:none;">
+
+<h1 class="chapterNumber">
+CHAPTER V
+</h1>
+<h3 class="finalSubHeading">
+THE FINAL CELEBRATION
+</h3>
+<h1 class="cinematicStory">
+HAPPY BIRTHDAY RAVALIKA ❤️
+</h1>
+
+
+<div id="countdown">
+
+<div class="timeBox">
+<span id="days">00</span>
+<p>DAYS</p>
+</div>
+
+<div class="timeBox">
+<span id="hours">00</span>
+<p>HOURS</p>
+</div>
+
+<div class="timeBox">
+<span id="minutes">00</span>
+<p>MINUTES</p>
+</div>
+
+<div class="timeBox">
+<span id="seconds">00</span>
+<p>SECONDS</p>
+</div>
+
+</div>
+
+<h2 class="birthdayTag">
+#TIGRESSSSS
+</h2>
+
+<p class="birthdayWish">
+
+The Countdown To The Special Day Has Begun ❤️
+
+A Beautiful Soul.
+A Crazy Friend.
+A Lifetime Memory.
+
+June 17 Belongs To The Tigressssss.
+
+</p>
+
+<button id="giftBtn">
+🎁 OPEN YOUR GIFT
+</button>
+
+</section>
+
+<div id="giftPopup" style="display:none;">
+
+<div class="giftBoxContainer">
+
+<div class="giftEmoji">
+🎁
+</div>
+
+<h2>
+A Special Gift Awaits...
+</h2>
+
+<button id="openGiftBtn">
+OPEN GIFT
+</button>
+
+</div>
+
+</div>
+
+<div id="letterPopup" style="display:none;">
+
+<div class="letterCard">
+
+<h1>
+A LETTER TO TIGRESSSSS ❤️
+</h1>
+
+<p id="letterContent">
+
+Dear Tigressssss 🐯,
+
+<br><br>
+
+Ravalika is far more than just a name; she is a true embodiment of transformation and resilience.
+
+<br><br>
+
+Having grown up in a life of luxury where she never even had to distinguish between sugar and salt, she has redefined her path through sheer determination.
+
+<br><br>
+
+Today, despite being a vegetarian, her ability to craft restaurant-quality chicken dishes without even tasting them is a testament to her dedication and mastery.
+
+<br><br>
+
+She navigates the delicate balance between a demanding professional career and her personal life with grace, turning every struggle into an opportunity for growth.
+
+<br><br>
+
+What truly sets her apart is her unwavering self-respect—whether she has abundance or nothing at all—and her ability to face life's hardships with a radiant smile.
+
+<br><br>
+
+She treats everyone who steps into her home with the nourishing generosity of Annapurna Mata, feeding them with love and warmth.
+
+<br><br>
+
+Some people are remembered.
+
+<br>
+
+Some people are admired.
+
+<br><br>
+
+But a few people become unforgettable.
+
+<br><br>
+
+Ravalika is one of them.
+
+<br><br>
+
+She is a Tigress 🐯
+
+<br><br>
+
+A woman of immense strength.
+
+<br>
+
+A source of inspiration.
+
+<br>
+
+A true example of balancing career and home.
+
+<br><br>
+
+Thank you for being my best friend 🤝
+
+<br><br>
+
+Happy Birthday, Ravalika 🎂
+
+<br><br>
+
+— Irfan 🤝
+
+</p>
+
+<button id="closeLetterBtn">
+BEST FRIEND FOREVER 🤝
+</button>
+
+</div>
+
+</div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
